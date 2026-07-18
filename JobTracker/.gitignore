@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+*.user
+.vs/
+**/appsettings.json
+**/node_modules/
+**/dist/
+.env
+Thumbs.db
+.DS_Store
